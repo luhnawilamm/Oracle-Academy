@@ -1,0 +1,35 @@
+// Bagian 7-1 - Soal 2/3: template class Animal (kode dari slide, dua kesalahan diperbaiki)
+// Perbaikan: "h = height;" seharusnya "height = h;" dan "speed = s" kurang tanda titik koma.
+public class Animal {
+
+    int weight, height;
+    double speed;
+
+    Animal() {
+        weight = 50;
+        height = 4;
+        speed = 2; // miles per hour
+    }
+
+    Animal(int w, int h, int s) {
+        weight = w;
+        height = h;
+        speed = s;
+    }
+
+    public double getTime(double miles) { // mendapatkan jumlah jam untuk menempuh jarak ini
+        return miles / speed;
+    }
+
+    public int getWeight() {
+        return weight;
+    }
+
+    public int getHeight() {
+        return height;
+    }
+
+    public double getSpeed() {
+        return speed;
+    }
+}
